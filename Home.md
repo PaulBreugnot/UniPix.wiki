@@ -8,7 +8,7 @@ No modeling skill is required to build your unique model : you just need to set 
 1. [Gallery](#gallery)
    1. [Import sprites](#import-sprites)
    2. [Preview](#preview)
-   3. Rename and delete
+   3. [Edit Menu](#edit-menu)
 
 2. Editor
    1. Toolbar
@@ -77,3 +77,25 @@ An animated [Babylon.js](https://www.babylonjs.com/) preview of the model.
 [[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/vile_3d.png|alt=Vile 3D]]
 
 Notice that displaying multiple 3D sprites at the same time can quickly become **VERY** resource consuming for your browser, so use it with caution... :grin: 
+
+## Edit Menu
+
+The menu at the top hand corner of each sprite allows you to perform various operations.
+
+[[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/edit_menu.png|alt=Edit Menu]]
+
+### Rename 
+
+Allows you to rename the sprite.
+
+[[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/rename.png|alt=Rename]]
+
+### Delete
+
+Pop up a confirm delete window.
+
+[[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/delete.png|alt=Delete]]
+
+### Edit Model
+
+Open the editor with the sprite. Same as the *Edit model* button.
