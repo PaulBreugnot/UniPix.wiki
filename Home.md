@@ -17,17 +17,17 @@ No modeling skill is required to build your unique model : you just need to set 
    4. Export to .stl
 
 # Gallery
-The *Gallery* is that place where you can preview all your saved sprites.
+The *Gallery* is the place where you can preview all your saved sprites.
 
-![Gallery]("https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/gallery.png")
+[[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/gallery.png|alt=Gallery]]
 
 ## Import sprites
 
-![Upload Button]("pictures/gallery/upload_button.png")
+[[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/upload_button.png|alt=Upload Button]]
 
 The *Upload New Sprite* button allows you to import a new sprite.
 
-![Upload]("pictures/gallery/upload.png")
+[[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/upload.png|alt=Upload]]
 
 ### Input File
 
@@ -39,8 +39,16 @@ Important notes about the input file :
   If the sprite look like 16x16, the file must be 16x16 (or similar), but a screenshot from Twitter won't work.
 
 - Pixels that you don't want to be modelled (such as the background) must be *transparent pixels*, with a null 
-  alpha value.
+  alpha value. Tools such as [Gimp](https://www.gimp.org/) and many other image edition softwares can help you to prepare your sprites.
 
+Here are some examples of valid sprites : 
+[[https://github.com/PaulBreugnot/UniPix/blob/master/examples/kirby_jumping.png|alt=kirby]]
+[[https://github.com/PaulBreugnot/UniPix/blob/master/examples/link_awakening.png|alt=link]]
+[[https://github.com/PaulBreugnot/UniPix/blob/master/examples/megamanX_shooting_fullarmor.png|alt=mega man x]]
+
+Others can be found in the [example directory](https://github.com/PaulBreugnot/UniPix/tree/master/examples), also available on your local machine once you have installed **UniPix**. Do not hesitate to use them for experiments!
+
+[The Spriters Resource](https://www.spriters-resource.com/) is an excellent web site that can provide you many spritesheets for all you favourite retro games :wink:
 
 ### Upload file
 
