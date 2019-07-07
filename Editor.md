@@ -57,4 +57,4 @@ The preview is updated dynamically as you are editing the model. When a row is s
 
 [[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/editor/sprite_view.png|alt=Sprite View]]
 
-The preview windows shows you the current state of the model, with the selected color highlighted in blue.
+The preview window shows the current state of the model, with the selected color highlighted in blue.
