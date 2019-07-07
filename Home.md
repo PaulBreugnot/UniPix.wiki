@@ -19,7 +19,7 @@ No modeling skill is required to build your unique model : you just need to set 
 # Gallery
 The *Gallery* is that place where you can preview all your saved sprites.
 
-![Gallery]("pictures/gallery/gallery.png")
+![Gallery]("/pictures/gallery/gallery.png")
 
 ## Import sprites
 
