@@ -10,9 +10,9 @@ No modeling skill is required to build your unique model : you just need to set 
    2. [Preview](Gallery#preview)
    3. [Edit Menu](Gallery#edit-menu)
 
-2. Editor
-   1. Toolbar
-   2. Global parameters
-   3. Color Map
-   4. Export to .stl
+2. [Editor](Editor)
+   1. [Toolbar](Editor#toolbar)
+   2. [Size Menu](Editor#size-menu)
+   3. [Color Map](Editor#color-map)
+   4. [Preview Window](Editor#preview-window)
 
