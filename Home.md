@@ -7,7 +7,7 @@ No modeling skill is required to build your unique model : you just need to set 
 # Table of contents
 1. [Gallery](#gallery)
    1. [Import sprites](#import-sprites)
-   2. Preview
+   2. [Preview](#preview)
    3. Rename and delete
 
 2. Editor
@@ -41,6 +41,8 @@ Important notes about the input file :
 - Pixels that you don't want to be modelled (such as the background) must be *transparent pixels*, with a null 
   alpha value. Tools such as [Gimp](https://www.gimp.org/) and many other image edition softwares can help you to prepare your sprites.
 
+- Notice that **UniPix** is still in development, and the application is literally running in *development* mode, with an [sqlite](https://sqlite.org/index.html) database not made for production but prototyping. In consequence, the maximum sprite size can be limited, depending on your configuration.
+
 Here are some examples of valid sprites : 
 [[https://github.com/PaulBreugnot/UniPix/blob/master/examples/kirby_jumping.png|alt=kirby]]
 [[https://github.com/PaulBreugnot/UniPix/blob/master/examples/link_awakening.png|alt=link]]
@@ -58,4 +60,20 @@ When you click on *upload*, the following operations occur :
 - a basic "color map" is generated, that you can then modify and that is used to
   preview your model in the application or to build .stl files.
 
+## Preview
 
+Once uploaded, you can preview your sprite in two modes.
+
+### 2D Preview
+
+SVG representation of the sprite, so that it always looks cool. :stuck_out_tongue: 
+
+[[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/vile_2d.png|alt=Vile 2D]]
+
+### 3D Preview
+
+An animated [Babylon.js](https://www.babylonjs.com/) preview of the model.
+
+[[https://github.com/PaulBreugnot/UniPix/blob/master/docs/pictures/gallery/vile_3d.png|alt=Vile 3D]]
+
+Notice that displaying multiple 3D sprites at the same time can quickly become **VERY** resource consuming for your browser, so use it with caution... :grin: 
